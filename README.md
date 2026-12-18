@@ -1,4 +1,4 @@
-Hi, I'm Nathan, a CS student into systems and game development.
+Hi, I'm Nathan, a CS student who likes systems.
 
 Currently learning:
 - homelabbing
